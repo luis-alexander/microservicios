@@ -3,7 +3,7 @@ import requests
 # Para hacer una solicitud a una API necesitamos la URL del endpoint y necesitamos headers (opcionales)
 
 def request_info():
-    url = 'http://localhost:5001/api/info'
+    url = 'http://localhost:8080/api/info'
     response = requests.get(url)
     return response.json()
 
@@ -14,7 +14,7 @@ def request_info():
 # print(data.get('version'))
 
 def request_sumar():
-    url = 'http://localhost:5001/api/sumar'
+    url = 'http://localhost:8080/api/sumar'
 
     data = {
         'a' : 5,
